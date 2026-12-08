@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cartagena Tech Solutions - Soluciones digitales de alto impacto, desarrollo de software, Inteligencia Artificial y ciberseguridad impulsados por talento de la Universidad de Cartagena.">
+    <title>Cartagena Tech Solutions - Soluciones Digitales & IA</title>
+    
+    <!-- Fuentes de Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Hoja de Estilos Principal -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- 1. BARRA DE NAVEGACIÓN SUPERIOR (NAVBAR STICKY) -->
+    <header class="site-nav">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo" title="Inicio - Cartagena Tech">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                    </svg>
+                </div>
+                <span class="logo-text">Cartagena Tech</span>
+            </a>
+
+            <nav aria-label="Secciones del portal">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active" aria-current="page">Inicio</a></li>
+                    <li><a href="productos.html">Productos y servicios</a></li>
+                    <li><a href="quienes_somos.html">Quiénes Somos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="https://www.unicartagena.edu.co" target="_blank" rel="noopener noreferrer">Universidad de Cartagena</a></li>
+                    
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION CON ESTADÍSTICAS -->
+    <section class="hero-section">
+        <div class="hero-badge">
+            <span class="badge-dot"></span>
+            Alianza Académica & Innovación 2026 | Unicartagena
+        </div>
+
+        <h1 class="hero-title">
+            Soluciones Digitales & <br>
+            <span class="text-gradient">Inteligencia Artificial</span> de Alto Impacto
+        </h1>
+
+        <p class="hero-subtitle">
+            Plataforma de ingeniería de software y analítica avanzada fundada por investigadores y graduandos de la Universidad de Cartagena. Impulsamos la transformación digital regional e internacional.
+        </p>
+
+        <div class="hero-actions">
+            <a href="productos.html" class="btn-primary">
+                Explorar Catálogo Tech
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="contacto.html" class="btn-secondary">Contactar un Especialista</a>
+        </div>
+
+        <!-- MÉTICAS Y ESTADÍSTICAS CLAVE -->
+        <div class="hero-stats">
+            <div class="stat-card">
+                <div class="stat-number">+15</div>
+                <div class="stat-label">Proyectos Desplegados</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">99.9%</div>
+                <div class="stat-label">Disponibilidad Cloud</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Talento Unicartagena</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">4.9 / 5</div>
+                <div class="stat-label">Satisfacción Clientes</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. MENÚ PRINCIPAL POR IMÁGENES (REQUERIDO DEL ENTREGABLE 1 CONSERVADO) -->
+    <main class="menu-container" id="menu-principal">
+        <div class="section-header">
+            <span class="section-badge">Módulos del Portal</span>
+            <h2 class="section-title">Explora Nuestras Secciones Clave</h2>
+            <p class="section-subtitle">Selecciona una tarjeta interactiva para navegar por la información oficial de la empresa y la universidad.</p>
+        </div>
+
+        <nav class="nav-grid" aria-label="Menú principal por imágenes">
+            <!-- a) Ítem para llevar a Productos y Servicios -->
+            <article class="portal-card">
+                <a href="productos.html" class="portal-image" title="Ir a Servicios y Productos">
+                    <img src="img/productos_tech.jpg" alt="Catálogo de Productos y Servicios Tech">
+                </a>
+                    <div class="image-overlay">
+                        <span class="card-tag tag-products">Catálogo 2026</span>
+                        <div class="card-title">
+                            Productos y servicios
+                        </div>
+                        <p class="card-description">Software, APIs de IA y soluciones cloud diseñadas para la industria marítima y regional.</p>
+                    </div>
+            </article>
+
+            <!-- b) Ítem para llevar a Quiénes Somos -->
+            <article class="portal-card">
+                <a href="quienes_somos.html" class="portal-image" title="Ir a Quiénes Somos">
+                    <img src="img/equipo.jpg" alt="Equipo de Trabajo Cartagena Tech">
+                </a>
+                    <div class="image-overlay">
+                        <span class="card-tag tag-about">Nuestra Historia</span>
+                        <div class="card-title">
+                            ¿Quiénes Somos?
+                        </div>
+                        <p class="card-description">Conoce la misión, visión y valores de nuestro equipo de ingenieros de sistemas.</p>
+                    </div>
+            </article>
+
+            <!-- c) Formulario de contacto -->
+            <article class="portal-card">
+                <a href="contacto.html" class="portal-image" title="Ir al Formulario de Contacto">
+                    <img src="img/contacto.jpg" alt="Módulo de Contacto y Asesoría">
+                </a>
+                    <div class="image-overlay">
+                        <span class="card-tag tag-contact">Atención 24/7</span>
+                        <div class="card-title">
+                            Contacto Directo
+                        </div>
+                        <p class="card-description">Solicita cotizaciones, soporte técnico o agenda una consultoría personalizada.</p>
+                    </div>
+            </article>
+
+            <!-- d) Ítem para llevar al Portal Unicartagena -->
+            <article class="portal-card">
+                <a href="https://www.unicartagena.edu.co" target="_blank" rel="noopener noreferrer" class="portal-image" title="Visitar Universidad de Cartagena">
+                    <img src="img/unicartagena.jpg" alt="Portal Universidad de Cartagena">
+                </a>
+                    <div class="image-overlay">
+                        <span class="card-tag tag-academic">Portal Institucional</span>
+                        <div class="card-title">
+                            Unicartagena
+                        </div>
+                        <p class="card-description">Accede a la web oficial de la alma máter de nuestro equipo fundador.</p>
+                    </div>
+            </article>
+        </nav>
+    </main>
+
+    <!-- 4. VENTAJAS Y CARACTERÍSTICAS -->
+    <section class="features-section">
+        <div class="section-header">
+            <span class="section-badge">Ventajas Competitivas</span>
+            <h2 class="section-title">¿Por Qué Elegir Cartagena Tech?</h2>
+            <p class="section-subtitle">Combinamos rigor académico e investigación universitaria con estándares de desarrollo de nivel empresarial.</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🚀</div>
+                <h3>Arquitectura Cloud-Native</h3>
+                <p>Construimos aplicaciones escalables y optimizadas con microservicios para despliegues instantáneos en la nube como Vercel y AWS.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🤖</div>
+                <h3>Inteligencia Artificial Aplicada</h3>
+                <p>Integración de agentes inteligentes, análisis predictivo de datos y modelos LLM adaptados a las operaciones locales.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🛡️</div>
+                <h3>Ciberseguridad Avanzada</h3>
+                <p>Protocolos de seguridad de nivel bancario, encriptado de datos punta a punta y auditorías continuas de código.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎓</div>
+                <h3>Respaldo Institucional</h3>
+                <p>Nuestras soluciones cuentan con el sello de calidad e investigación de la Facultad de Ingeniería de la Universidad de Cartagena.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. STACK TECNOLÓGICO -->
+    <section class="tech-section">
+        <div class="section-header">
+            <span class="section-badge">Ecosistema Técnico</span>
+            <h2 class="section-title">Tecnologías de Vanguardia</h2>
+            <p class="section-subtitle">Utilizamos las herramientas más avanzadas de la industria del software moderno.</p>
+        </div>
+
+        <div class="tech-grid">
+            <div class="tech-badge"><span>🌐</span> HTML5 & CSS3 Moderno</div>
+            <div class="tech-badge"><span>⚡</span> JavaScript ES6+ / Node.js</div>
+            <div class="tech-badge"><span>🐍</span> Python & Data Science</div>
+            <div class="tech-badge"><span>⚛️</span> React & Next.js</div>
+            <div class="tech-badge"><span>☁️</span> Vercel Cloud & Docker</div>
+            <div class="tech-badge"><span>🛢️</span> PostgreSQL / MongoDB</div>
+            <div class="tech-badge"><span>🔒</span> Encriptado AES-256</div>
+        </div>
+    </section>
+
+    <!-- 6. TESTIMONIOS & CASOS DE ÉXITO -->
+    <section class="testimonials-section">
+        <div class="section-header">
+            <span class="section-badge">Casos de Éxito</span>
+            <h2 class="section-title">Confianza y Excelencia</h2>
+            <p class="section-subtitle">Lo que dicen los directores y clientes sobre nuestra metodología de desarrollo.</p>
+        </div>
+
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="quote-text">"La implementación de SmartPort AI optimizó los tiempos de despacho logístico en la Bahía de Cartagena en un 35%. Excelente calidad de software."</p>
+                <div class="client-profile">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" alt="Cliente Logística" class="client-avatar">
+                    <div class="client-details">
+                        <h4>Ing. Carlos Mendoza</h4>
+                        <p>Director de Operaciones Portuarias</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="quote-text">"El equipo de Cartagena Tech combina agilidad, visión moderna de diseño e integración de Inteligencia Artificial que supera cualquier expectativa."</p>
+                <div class="client-profile">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="Cliente Corporativo" class="client-avatar">
+                    <div class="client-details">
+                        <h4>Dra. Elena Ramos</h4>
+                        <p>Líder de Investigación & Innovación</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. BANNER CTA -->
+    <section class="cta-banner">
+        <div class="cta-box">
+            <h2>¿Tienes un Proyecto o Solución en Mente?</h2>
+            <p>Trabaja directamente con nuestro equipo de ingenieros para diseñar y desplegar tu plataforma web o sistema de software.</p>
+            <div class="hero-actions" style="margin-bottom: 0;">
+                <a href="contacto.html" class="btn-primary">Solicitar Asesoría Técnica</a>
+                <a href="productos.html" class="btn-secondary">Ver Catálogo Completo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. PIE DE PÁGINA COMPLETO Y PROFESIONAL -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="brand-logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+                        </div>
+                        <span class="logo-text">Cartagena Tech</span>
+                    </a>
+                    <p>Impulsando la innovación tecnológica, el desarrollo de software y la investigación desde el Caribe colombiano para el mundo.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navegación</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="productos.html">Productos y servicios</a></li>
+                        <li><a href="quienes_somos.html">Quiénes Somos</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Enlaces Útiles</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://www.unicartagena.edu.co" target="_blank" rel="noopener noreferrer">Universidad de Cartagena</a></li>
+                        <li><a href="contacto.html">Soporte Técnico</a></li>
+                        <li><a href="productos.html">Catálogo 2026</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <div class="academic-badge-footer">
+                        <h5>🎓 Proyecto Académico Evaluable</h5>
+                        <p>Este Portal es realizado con fines académicos</p>
+                        <p style="margin-top: 8px;"><strong>Integrantes del grupo</strong><br><span class="student-credit">Yuriana Cantillo Sabalza</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Cartagena Tech Solutions. Todos los derechos reservados.</p>
+                <p>Segundo Taller Evaluable · Universidad de Cartagena</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

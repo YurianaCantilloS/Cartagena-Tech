@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo ampliado de Productos, Servicios Tecnológicos y Servicios Cloud de Cartagena Tech Solutions.">
+    <title>Productos y Servicios - Cartagena Tech</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN SUPERIOR -->
+    <header class="site-nav">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo" title="Inicio - Cartagena Tech">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+                </div>
+                <span class="logo-text">Cartagena Tech</span>
+            </a>
+
+            <nav aria-label="Secciones del portal">
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html" class="active" aria-current="page">Productos y servicios</a></li>
+                    <li><a href="quienes_somos.html">Quiénes Somos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="https://www.unicartagena.edu.co" target="_blank" rel="noopener noreferrer">Universidad de Cartagena</a></li>
+                    
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CABECERA DE LA PÁGINA (SIN LOGO DUPLICADO, SOLO BOTÓN PÍLDORA CIAN) -->
+    <div class="sub-header">
+        <div class="header-top">
+            <a href="index.html" class="btn-back">← Volver al Menú Principal</a>
+        </div>
+        <h1 class="page-title">Productos y servicios tecnológicos</h1>
+        <p class="page-subtitle">Productos de software de vanguardia construidos para transformar organizaciones públicas y privadas.</p>
+    </div>
+
+    <main class="page-container">
+        
+        <!-- PESTAÑAS DE FILTRO -->
+        <div class="filter-tabs" role="group" aria-label="Filtrar el catálogo" hidden>
+            <button type="button" class="tab-btn" data-filter="todos" aria-pressed="true">Todo</button>
+            <button type="button" class="tab-btn" data-filter="ia" aria-pressed="false">Inteligencia artificial</button>
+            <button type="button" class="tab-btn" data-filter="seguridad" aria-pressed="false">Ciberseguridad</button>
+            <button type="button" class="tab-btn" data-filter="cloud" aria-pressed="false">Nube y educación</button>
+            <button type="button" class="tab-btn" data-filter="datos" aria-pressed="false">Datos e integraciones</button>
+            <button type="button" class="tab-btn" data-filter="servicio" aria-pressed="false">Servicios de consultoría</button>
+        </div>
+
+        <!-- REJILLA AMPLIADA DE PRODUCTOS (6 PRODUCTOS COMPLETOS) -->
+        <p class="catalog-count" id="catalog-count" role="status"></p>
+        <div class="products-grid">
+
+            <article class="product-card" data-category="ia">
+                <div class="product-img-wrapper">
+                    <img src="img/smartport.jpg" alt="Plataforma SmartPort AI">
+                    <span class="product-badge">Logística & IA</span>
+                </div>
+                <div class="product-body">
+                    <h2>SmartPort Analytics AI</h2>
+                    <p>Sistema inteligente de monitoreo de carga y predicción de rutas marítimas desarrollado para optimizar la logística de embarcaciones en la Bahía de Cartagena.</p>
+                    <ul class="product-features">
+                        <li>Dashboards en tiempo real</li>
+                        <li>Modelos predictivos de tráfico marítimo</li>
+                        <li>API RESTful integrable en la nube</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="seguridad">
+                <div class="product-img-wrapper">
+                    <img src="img/shield.jpg" alt="Ciberseguridad Shield">
+                    <span class="product-badge">Ciberseguridad</span>
+                </div>
+                <div class="product-body">
+                    <h2>Heroica Shield Pro</h2>
+                    <p>Módulo de seguridad perimetral y detección temprana de amenazas en la nube. Ayuda a identificar riesgos en arquitecturas institucionales.</p>
+                    <ul class="product-features">
+                        <li>Encriptado de grado militar AES-256</li>
+                        <li>Protección DDoS automatizada 24/7</li>
+                        <li>Auditorías continuas de código con IA</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="cloud">
+                <div class="product-img-wrapper">
+                    <img src="img/unicloud.jpg" alt="Gestor Académico UniCloud">
+                    <span class="product-badge">Educación & Cloud</span>
+                </div>
+                <div class="product-body">
+                    <h2>UniCloud Campus Suite</h2>
+                    <p>Ecosistema integral para la gestión de investigación, campus virtual y repositorio de datos académicos para universidades e institutos modernos.</p>
+                    <ul class="product-features">
+                        <li>Sincronización en la nube 24/7</li>
+                        <li>Gestión de credenciales digitales seguras</li>
+                        <li>Integración nativa con plataformas educativas</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="datos">
+                <div class="product-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=600&q=80" alt="Caribe DataHub API">
+                    <span class="product-badge">Big Data & APIs</span>
+                </div>
+                <div class="product-body">
+                    <h2>Caribe DataHub API</h2>
+                    <p>Infraestructura de microservicios y Data Lake para consultar indicadores económicos, meteorológicos y turísticos en tiempo real del Caribe colombiano.</p>
+                    <ul class="product-features">
+                        <li>Microservicios de alta concurrencia</li>
+                        <li>Documentación Swagger / OpenAPI</li>
+                        <li>Soporte de autenticación OAuth 2.0</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="ia">
+                <div class="product-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80" alt="Agentes de IA Conversacional">
+                    <span class="product-badge">IA Conversacional</span>
+                </div>
+                <div class="product-body">
+                    <h2>Cartagena AI Agent Bot</h2>
+                    <p>Agentes virtuales con procesamiento de lenguaje natural (NLP) entrenados con documentación propia para atención automatizada al cliente.</p>
+                    <ul class="product-features">
+                        <li>Integración en Web y WhatsApp</li>
+                        <li>Respuestas automatizadas inteligentes</li>
+                        <li>Panel de métricas y satisfacción</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="servicio">
+                <div class="product-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=80" alt="Consultoría Técnica">
+                    <span class="product-badge">Servicio · Consultoría técnica</span>
+                </div>
+                <div class="product-body">
+                    <h2>Consultoría & Auditoría Cloud</h2>
+                    <p>Servicios de diagnóstico de arquitectura de software, migración a Vercel/AWS y optimización de rendimiento para aplicaciones web exigentes.</p>
+                    <ul class="product-features">
+                        <li>Revisión profunda de código limpio</li>
+                        <li>Optimización SEO y Core Web Vitals</li>
+                        <li>Soporte y capacitación personalizada</li>
+                    </ul>
+                </div>
+            </article>
+
+        </div>
+
+        <!-- METODOLOGÍA DE TRABAJO -->
+        <section class="methodology-section">
+            <div class="section-header">
+                <span class="section-badge">Metodología Ágil</span>
+                <h2 class="section-title">¿Cómo Desarrollamos Tu Solución?</h2>
+                <p class="section-subtitle">Un proceso estructurado de 4 pasos para garantizar la máxima calidad en cada entregable.</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-num">01</div>
+                    <h3>Descubrimiento & Análisis</h3>
+                    <p>Definimos objetivos de negocio, arquitectura y requerimientos técnicos específicos con el cliente.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-num">02</div>
+                    <h3>Diseño UI/UX Prototipado</h3>
+                    <p>Creamos interfaces modernas, responsivas y accesibles enfocadas en la mejor experiencia de usuario.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-num">03</div>
+                    <h3>Desarrollo & Pruebas QA</h3>
+                    <p>Construcción de código modular con pruebas de ciberseguridad, rendimiento y compatibilidad multi-navegador.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-num">04</div>
+                    <h3>Despliegue Cloud & Soporte</h3>
+                    <p>Puesta en producción en plataformas como Vercel y monitoreo continuo 24/7 con disponibilidad garantizada.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN DE PLANES Y SERVICIOS -->
+        <section class="pricing-section">
+            <div class="section-header">
+                <span class="section-badge">Modelos de Trabajo</span>
+                <h2 class="section-title">Planes & Coberturas</h2>
+                <p class="section-subtitle">Opciones flexibles adaptadas para PyMEs, grandes empresas e instituciones académicas.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div>
+                        <span class="plan-badge">Inicial / Startup</span>
+                        <div class="plan-name">Plan Desarrollo Web</div>
+                        <div class="plan-price">A Medida <span>/ Proyecto</span></div>
+                        <ul class="plan-features">
+                            <li>Diseño responsivo HTML5/CSS3/JS</li>
+                            <li>Despliegue automático en Vercel</li>
+                            <li>Formulario de contacto integrado</li>
+                            <li>Soporte técnico por 30 días</li>
+                        </ul>
+                    </div>
+                    <a href="contacto.html" class="btn-secondary" style="text-align: center;">Solicitar Plan</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div>
+                        <span class="plan-badge">Recomendado</span>
+                        <div class="plan-name">Plan Empresarial & IA</div>
+                        <div class="plan-price">A Medida <span>/ Consultoría</span></div>
+                        <ul class="plan-features">
+                            <li>Arquitectura Cloud-Native completa</li>
+                            <li>Integración de Agentes de IA & APIs</li>
+                            <li>Ciberseguridad Heroica Shield Pro</li>
+                            <li>Optimización SEO y Analytics 24/7</li>
+                        </ul>
+                    </div>
+                    <a href="contacto.html" class="btn-primary" style="text-align: center;">Solicitar Plan Empresarial</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div>
+                        <span class="plan-badge">Convenio Unicartagena</span>
+                        <div class="plan-name">Plan Institucional / I+D</div>
+                        <div class="plan-price">Académico <span>/ Investigación</span></div>
+                        <ul class="plan-features">
+                            <li>Desarrollo de proyectos universitarios</li>
+                            <li>Acceso a repositorios de datos locales</li>
+                            <li>Respaldo de docentes consultores</li>
+                            <li>Licenciamiento abierto académico</li>
+                        </ul>
+                    </div>
+                    <a href="contacto.html" class="btn-secondary" style="text-align: center;">Solicitar Convenio</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- WIDGET FLOTANTE DE CHATBOT EN LA ESQUINA INFERIOR -->
+    <div class="chatbot-widget">
+        <button class="chatbot-btn" id="chatbotToggleBtn" title="Asistente Virtual Cartagena Tech">
+            💬
+            <span class="ping-dot"></span>
+        </button>
+
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <div class="chatbot-title">
+                    <span>🤖</span>
+                    <span>Asistente Virtual Cartagena Tech</span>
+                </div>
+                <button class="chatbot-close" id="chatbotCloseBtn">&times;</button>
+            </div>
+
+            <div class="chatbot-messages" id="chatMessages">
+                <div class="chat-msg bot">
+                    👋 ¡Hola! Soy el asistente virtual de <strong>Cartagena Tech Solutions</strong>. ¿En qué te puedo ayudar hoy?
+                    <div class="faq-pills">
+                        <button class="faq-pill" onclick="sendFaq('¿Qué productos y servicios ofrecen?')">📦 Productos</button>
+                        <button class="faq-pill" onclick="sendFaq('¿Cuál es su vínculo con Unicartagena?')">🎓 Unicartagena</button>
+                        <button class="faq-pill" onclick="sendFaq('¿Cómo solicito una cotización?')">💼 Cotizar</button>
+                        <button class="faq-pill" onclick="sendFaq('¿Tienen soporte técnico 24/7?')">🛠️ Soporte</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chatbot-footer">
+                <input type="text" class="chatbot-input" id="chatInput" placeholder="Escribe tu pregunta..." onkeypress="if(event.key==='Enter') sendChatMessage()">
+                <button class="chatbot-send" onclick="sendChatMessage()">Enviar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA COMPLETO Y PROFESIONAL -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="brand-logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+                        </div>
+                        <span class="logo-text">Cartagena Tech</span>
+                    </a>
+                    <p>Impulsando la innovación tecnológica, el desarrollo de software y la investigación desde el Caribe colombiano.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navegación</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="productos.html">Productos y servicios</a></li>
+                        <li><a href="quienes_somos.html">Quiénes Somos</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Enlaces Útiles</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://www.unicartagena.edu.co" target="_blank" rel="noopener noreferrer">Universidad de Cartagena</a></li>
+                        <li><a href="contacto.html">Soporte Técnico</a></li>
+                        <li><a href="productos.html">Catálogo 2026</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <div class="academic-badge-footer">
+                        <h5>🎓 Proyecto Académico Evaluable</h5>
+                        <p>Este Portal es realizado con fines académicos</p>
+                        <p style="margin-top: 8px;"><strong>Integrantes del grupo</strong><br><span class="student-credit">Yuriana Cantillo Sabalza</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Cartagena Tech Solutions. Todos los derechos reservados.</p>
+                <p>Segundo Taller Evaluable · Universidad de Cartagena</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LÓGICA INTERACTIVA DEL CHATBOT -->
+    <script>
+        const toggleBtn = document.getElementById('chatbotToggleBtn');
+        const closeBtn = document.getElementById('chatbotCloseBtn');
+        const chatWindow = document.getElementById('chatbotWindow');
+        const chatMessages = document.getElementById('chatMessages');
+        const chatInput = document.getElementById('chatInput');
+
+        toggleBtn.addEventListener('click', () => {
+            chatWindow.classList.toggle('active');
+        });
+
+        closeBtn.addEventListener('click', () => {
+            chatWindow.classList.remove('active');
+        });
+
+        function sendFaq(questionText) {
+            addMessage(questionText, 'user');
+            setTimeout(() => {
+                let reply = "Gracias por tu consulta. Un especialista en ingeniería te responderá pronto.";
+                if (questionText.includes('Productos')) {
+                    reply = "Ofrecemos soluciones como SmartPort AI (logística), Heroica Shield (ciberseguridad), UniCloud (educación cloud), DataHub API y Agentes de IA Conversacional.";
+                } else if (questionText.includes('Unicartagena')) {
+                    reply = "Cartagena Tech nació en la Universidad de Cartagena — Facultad de Ingeniería. Todo nuestro equipo cuenta con respaldo académico e investigador.";
+                } else if (questionText.includes('Cotizar')) {
+                    reply = "Puedes solicitar una cotización completando el formulario en nuestra página de Contacto o escribiendo a contacto@cartagenatech.co.";
+                } else if (questionText.includes('Soporte')) {
+                    reply = "Sí, contamos con soporte técnico 24/7 para sistemas críticos en la nube y mantenimiento continuo.";
+                }
+                addMessage(reply, 'bot');
+            }, 600);
+        }
+
+        function sendChatMessage() {
+            const text = chatInput.value.trim();
+            if (!text) return;
+            addMessage(text, 'user');
+            chatInput.value = '';
+            setTimeout(() => {
+                addMessage("¡Recibido! Tu consulta sobre '" + text + "' ha sido registrada. También puedes dejarnos tus datos completos en nuestro módulo de Contacto.", 'bot');
+            }, 700);
+        }
+
+        function addMessage(text, sender) {
+            const msgDiv = document.createElement('div');
+            msgDiv.className = `chat-msg ${sender}`;
+            msgDiv.textContent = text;
+            chatMessages.appendChild(msgDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+        const filters = document.querySelector('.filter-tabs');
+        const products = document.querySelectorAll('.product-card');
+        const count = document.getElementById('catalog-count');
+        filters.hidden = false;
+        count.textContent = products.length + ' soluciones';
+
+        filters.querySelectorAll('button').forEach(button => {
+            button.addEventListener('click', () => {
+                filters.querySelector('[aria-pressed="true"]').setAttribute('aria-pressed', 'false');
+                button.setAttribute('aria-pressed', 'true');
+
+                let visible = 0;
+                products.forEach(product => {
+                    product.hidden = button.dataset.filter !== 'todos' &&
+                        product.dataset.category !== button.dataset.filter;
+                    if (!product.hidden) visible++;
+                });
+                count.textContent = visible === 1 ? '1 solución' : visible + ' soluciones';
+            });
+        });
+    </script>
+
+</body>
+</html>

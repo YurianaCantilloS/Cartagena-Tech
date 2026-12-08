@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Centro de Contacto y Asesorías Técnicas de Cartagena Tech Solutions. Solicita tu cotización de software.">
+    <title>Contacto - Cartagena Tech</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN SUPERIOR -->
+    <header class="site-nav">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo" title="Inicio - Cartagena Tech">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+                </div>
+                <span class="logo-text">Cartagena Tech</span>
+            </a>
+
+            <nav aria-label="Secciones del portal">
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos y servicios</a></li>
+                    <li><a href="quienes_somos.html">Quiénes Somos</a></li>
+                    <li><a href="contacto.html" class="active" aria-current="page">Contacto</a></li>
+                    <li><a href="https://www.unicartagena.edu.co" target="_blank" rel="noopener noreferrer">Universidad de Cartagena</a></li>
+                    
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CABECERA DE LA PÁGINA (SIN LOGO DUPLICADO, SOLO BOTÓN PÍLDORA CIAN) -->
+    <div class="sub-header">
+        <div class="header-top">
+            <a href="index.html" class="btn-back">← Volver al Menú Principal</a>
+        </div>
+
+        <h1 class="page-title">Centro de Contacto & Asesorías</h1>
+        <p class="page-subtitle">¿Tienes un proyecto en mente? Escríbenos y un especialista en ingeniería se pondrá en contacto contigo.</p>
+    </div>
+
+    <main class="page-container">
+        
+        <div class="contact-wrapper">
+            
+            <div class="contact-info-panel">
+                <h2>Conectemos</h2>
+                <p>Ofrecemos atención personalizada para empresas, instituciones y proyectos de investigación académica.</p>
+                
+                <div class="info-item">
+                    <div class="info-icon">📍</div>
+                    <div>
+                        <h4>Ubicación</h4>
+                        <p>Claustro de San Agustín, Universidad de Cartagena, Centro Histórico</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">✉️</div>
+                    <div>
+                        <h4>Correo Electrónico</h4>
+                        <p>contacto@cartagenatech.co</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">📞</div>
+                    <div>
+                        <h4>Atención Telefónica</h4>
+                        <p>+57 (605) 660 0000 Ext. 102</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-panel">
+                <h2>Formulario de contacto</h2>
+                <p class="form-note">Demostración académica. Usa datos de prueba. Las consultas se guardan en este navegador.</p>
+                <form class="responsive-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nombre">Nombre Completo *</label>
+                            <input type="text" id="nombre" name="nombre" required placeholder="Ej. Yuriana Cantillo">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Correo Electrónico *</label>
+                            <input type="email" id="email" name="email" required placeholder="tu.correo@ejemplo.com">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="telefono">Teléfono / WhatsApp</label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="+57 300 000 0000">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="tipo_servicio">Servicio de Interés</label>
+                            <select id="tipo_servicio" name="tipo_servicio">
+                                <option value="software">Desarrollo de Software Cloud</option>
+                                <option value="ia">Inteligencia Artificial & Analítica</option>
+                                <option value="ciberseguridad">Ciberseguridad & Shield</option>
+                                <option value="unicartagena">Convenio Académico Unicartagena</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje">Detalle de la Consulta *</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Describe los requerimientos de tu proyecto o inquietud..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Guardar consulta de prueba</button>
+                    <p id="form-message" role="status"></p>
+                </form>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- WIDGET FLOTANTE DE CHATBOT -->
+    <div class="chatbot-widget">
+        <button class="chatbot-btn" id="chatbotToggleBtn" title="Asistente Virtual Cartagena Tech">
+            💬
+            <span class="ping-dot"></span>
+        </button>
+
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <div class="chatbot-title">
+                    <span>🤖</span>
+                    <span>Asistente Virtual Cartagena Tech</span>
+                </div>
+                <button class="chatbot-close" id="chatbotCloseBtn">&times;</button>
+            </div>
+
+            <div class="chatbot-messages" id="chatMessages">
+                <div class="chat-msg bot">
+                    👋 ¡Hola! Soy el asistente virtual de <strong>Cartagena Tech Solutions</strong>. ¿En qué te puedo ayudar hoy?
+                    <div class="faq-pills">
+                        <button class="faq-pill" onclick="sendFaq('¿Qué productos y servicios ofrecen?')">📦 Productos</button>
+                        <button class="faq-pill" onclick="sendFaq('¿Cuál es su vínculo con Unicartagena?')">🎓 Unicartagena</button>
+                        <button class="faq-pill" onclick="sendFaq('¿Cómo solicito una cotización?')">💼 Cotizar</button>
+                        <button class="faq-pill" onclick="sendFaq('¿Tienen soporte técnico 24/7?')">🛠️ Soporte</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chatbot-footer">
+                <input type="text" class="chatbot-input" id="chatInput" placeholder="Escribe tu pregunta..." onkeypress="if(event.key==='Enter') sendChatMessage()">
+                <button class="chatbot-send" onclick="sendChatMessage()">Enviar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA COMPLETO Y PROFESIONAL -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="brand-logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+                        </div>
+                        <span class="logo-text">Cartagena Tech</span>
+                    </a>
+                    <p>Impulsando la innovación tecnológica, el desarrollo de software y la investigación desde el Caribe colombiano.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navegación</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="productos.html">Productos y servicios</a></li>
+                        <li><a href="quienes_somos.html">Quiénes Somos</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Enlaces Útiles</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://www.unicartagena.edu.co" target="_blank" rel="noopener noreferrer">Universidad de Cartagena</a></li>
+                        <li><a href="contacto.html">Soporte Técnico</a></li>
+                        <li><a href="productos.html">Catálogo 2026</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <div class="academic-badge-footer">
+                        <h5>🎓 Proyecto Académico Evaluable</h5>
+                        <p>Este Portal es realizado con fines académicos</p>
+                        <p style="margin-top: 8px;"><strong>Integrantes del grupo</strong><br><span class="student-credit">Yuriana Cantillo Sabalza</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Cartagena Tech Solutions. Todos los derechos reservados.</p>
+                <p>Segundo Taller Evaluable · Universidad de Cartagena</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const toggleBtn = document.getElementById('chatbotToggleBtn');
+        const closeBtn = document.getElementById('chatbotCloseBtn');
+        const chatWindow = document.getElementById('chatbotWindow');
+        const chatMessages = document.getElementById('chatMessages');
+        const chatInput = document.getElementById('chatInput');
+
+        toggleBtn.addEventListener('click', () => {
+            chatWindow.classList.toggle('active');
+        });
+
+        closeBtn.addEventListener('click', () => {
+            chatWindow.classList.remove('active');
+        });
+
+        function sendFaq(questionText) {
+            addMessage(questionText, 'user');
+            setTimeout(() => {
+                let reply = "Gracias por tu consulta. Un especialista en ingeniería te responderá pronto.";
+                if (questionText.includes('Productos')) {
+                    reply = "Ofrecemos soluciones como SmartPort AI (logística), Heroica Shield (ciberseguridad), UniCloud (educación cloud), DataHub API y Agentes de IA Conversacional.";
+                } else if (questionText.includes('Unicartagena')) {
+                    reply = "Cartagena Tech nació en la Universidad de Cartagena — Facultad de Ingeniería. Todo nuestro equipo cuenta con respaldo académico e investigador.";
+                } else if (questionText.includes('Cotizar')) {
+                    reply = "Puedes solicitar una cotización completando el formulario en nuestra página de Contacto o escribiendo a contacto@cartagenatech.co.";
+                } else if (questionText.includes('Soporte')) {
+                    reply = "Sí, contamos con soporte técnico 24/7 para sistemas críticos en la nube y mantenimiento continuo.";
+                }
+                addMessage(reply, 'bot');
+            }, 600);
+        }
+
+        function sendChatMessage() {
+            const text = chatInput.value.trim();
+            if (!text) return;
+            addMessage(text, 'user');
+            chatInput.value = '';
+            setTimeout(() => {
+                addMessage("¡Recibido! Tu consulta sobre '" + text + "' ha sido registrada. También puedes dejarnos tus datos completos en nuestro módulo de Contacto.", 'bot');
+            }, 700);
+        }
+
+        function addMessage(text, sender) {
+            const msgDiv = document.createElement('div');
+            msgDiv.className = `chat-msg ${sender}`;
+            msgDiv.textContent = text;
+            chatMessages.appendChild(msgDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+        const contactForm = document.querySelector('.responsive-form');
+        const formMessage = document.getElementById('form-message');
+        contactForm.addEventListener('submit', event => {
+            event.preventDefault();
+            const datos = Object.fromEntries(new FormData(contactForm));
+            datos.fecha = new Date().toISOString();
+
+            try {
+                const contactos = JSON.parse(localStorage.getItem('contactos') || '[]');
+                contactos.push(datos);
+                localStorage.setItem('contactos', JSON.stringify(contactos));
+                formMessage.textContent = 'Tu consulta de prueba se guardó en este navegador.';
+                contactForm.reset();
+            } catch {
+                formMessage.textContent = 'No se pudo guardar la consulta en este navegador.';
+            }
+        });
+    </script>
+
+</body>
+</html>
