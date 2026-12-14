@@ -4,9 +4,9 @@ Sitio web estático que presenta el equipo de Cartagena Tech, sus servicios tecn
 
 ## Vista previa
 
-![Cartagena Tech — Soluciones digitales e IA con datos de ejemplo](vista-previa.svg)
+![Portada del sitio web Cartagena Tech y sus servicios](vista-real.png)
 
-Vista ilustrada del software basada en su interfaz, con datos de ejemplo.
+Captura de la interfaz en ejecución.
 
 [Ver proyecto en línea](https://cartagena-tech-eight.vercel.app)
 
